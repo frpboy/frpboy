@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T12:23:21.288Z",
+  "generated_at": "2026-11-28T20:35:25.400Z",
   "account": "frpboy",
   "timezone": "Asia/Kolkata",
   "data_scope": "public",
@@ -33,37 +33,37 @@
     "forks_received": 1,
     "commits_collected": 590,
     "prs": 1002,
-    "prs_merged": 422,
-    "prs_open": 179,
+    "prs_merged": 424,
+    "prs_open": 175,
     "issues": 122
   },
   "languages": {
     "bytes": {
-      "JavaScript": 11068372,
-      "Python": 3160911,
-      "TypeScript": 40665861,
-      "Go": 692564,
+      "TypeScript": 40711989,
       "CSS": 842616,
-      "Batchfile": 10416,
+      "JavaScript": 11068372,
+      "Python": 3179147,
+      "Rust": 50625151,
       "Shell": 557707,
       "PowerShell": 142347,
-      "Makefile": 12112,
-      "HTML": 2590997,
-      "Dockerfile": 13575,
-      "Rust": 50625151,
       "RenderScript": 2,
       "Kotlin": 3386413,
       "C": 1208276,
+      "HTML": 2590997,
       "PLpgSQL": 158487,
-      "MDX": 12361824,
+      "MDX": 12367322,
+      "C#": 1295377,
+      "Inno Setup": 8415,
+      "Go": 692564,
+      "Batchfile": 10416,
+      "Makefile": 12112,
+      "Dockerfile": 13575,
       "Dart": 16867350,
       "C++": 149476,
       "CMake": 76938,
       "Swift": 192494,
       "Objective-C": 7850,
       "Java": 157652,
-      "C#": 1295377,
-      "Inno Setup": 8415,
       "Ruby": 6032,
       "GLSL": 4005,
       "Handlebars": 1052,
@@ -87,13 +87,58 @@
   "repos": {
     "list": [
       {
+        "name": "repo-verse",
+        "fork": true,
+        "archived": false,
+        "language": "TypeScript",
+        "stars": 0,
+        "forks": 0,
+        "pushed_at": "2026-11-28T19:11:58Z"
+      },
+      {
+        "name": "The-last-signal-",
+        "fork": true,
+        "archived": false,
+        "language": "Python",
+        "stars": 0,
+        "forks": 0,
+        "pushed_at": "2026-11-28T18:58:50Z"
+      },
+      {
+        "name": "Seali",
+        "fork": false,
+        "archived": false,
+        "language": "Kotlin",
+        "stars": 1,
+        "forks": 0,
+        "pushed_at": "2026-11-28T18:20:16Z"
+      },
+      {
         "name": "frpboy",
         "fork": false,
         "archived": false,
         "language": "JavaScript",
         "stars": 1,
         "forks": 0,
-        "pushed_at": "2026-11-28T12:14:26Z"
+        "pushed_at": "2026-11-28T17:10:48Z"
+      },
+      {
+        "name": "frpboy-Portfolio",
+        "fork": false,
+        "archived": false,
+        "language": "TypeScript",
+        "stars": 0,
+        "forks": 0,
+        "pushed_at": "2026-11-28T16:09:57Z"
+      },
+      {
+        "name": "Scrobblix",
+        "fork": false,
+        "archived": false,
+        "language": "C#",
+        "stars": 0,
+        "forks": 0,
+        "pushed_at": "2026-11-28T15:17:46Z"
       },
       {
         "name": "internet-monitor",
@@ -123,33 +168,6 @@
         "pushed_at": "2026-11-28T10:46:00Z"
       },
       {
-        "name": "The-last-signal-",
-        "fork": true,
-        "archived": false,
-        "language": "Python",
-        "stars": 0,
-        "forks": 0,
-        "pushed_at": "2026-11-28T10:20:10Z"
-      },
-      {
-        "name": "Seali",
-        "fork": false,
-        "archived": false,
-        "language": "Kotlin",
-        "stars": 1,
-        "forks": 0,
-        "pushed_at": "2026-11-28T08:15:56Z"
-      },
-      {
-        "name": "repo-verse",
-        "fork": true,
-        "archived": false,
-        "language": "TypeScript",
-        "stars": 0,
-        "forks": 0,
-        "pushed_at": "2026-11-28T05:07:32Z"
-      },
-      {
         "name": "NahThatsFake",
         "fork": false,
         "archived": false,
@@ -157,15 +175,6 @@
         "stars": 0,
         "forks": 0,
         "pushed_at": "2026-11-28T02:18:07Z"
-      },
-      {
-        "name": "frpboy-Portfolio",
-        "fork": false,
-        "archived": false,
-        "language": "TypeScript",
-        "stars": 0,
-        "forks": 0,
-        "pushed_at": "2026-11-27T13:14:47Z"
       },
       {
         "name": "ai-black-hole",
@@ -202,15 +211,6 @@
         "stars": 0,
         "forks": 0,
         "pushed_at": "2026-11-24T23:02:00Z"
-      },
-      {
-        "name": "Scrobblix",
-        "fork": false,
-        "archived": false,
-        "language": "C#",
-        "stars": 0,
-        "forks": 0,
-        "pushed_at": "2026-11-23T01:38:50Z"
       },
       {
         "name": "Mornye",
@@ -483,9 +483,9 @@
         "pushed_at": "2026-01-19T19:12:38Z"
       }
     ],
-    "collected_at": "2026-11-28T12:23:21.288Z"
+    "collected_at": "2026-11-28T20:35:25.400Z"
   },
-  "repos_collected_at": "2026-11-28T12:23:21.288Z",
+  "repos_collected_at": "2026-11-28T20:35:25.400Z",
   "activity": {
     "days": {
       "2026-10-22": 72,
@@ -503,7 +503,7 @@
       "2026-11-08": 1,
       "2026-11-09": 1,
       "2026-11-11": 2,
-      "2026-11-15": 39,
+      "2026-11-15": 25,
       "2026-11-16": 23,
       "2026-11-17": 9,
       "2026-11-18": 33,
@@ -515,8 +515,8 @@
       "2026-11-24": 2,
       "2026-11-25": 19,
       "2026-11-26": 52,
-      "2026-11-27": 58,
-      "2026-11-28": 12
+      "2026-11-27": 59,
+      "2026-11-28": 25
     },
     "commit_days": {
       "2026-10-22": 72,
@@ -525,7 +525,7 @@
       "2026-10-28": 70,
       "2026-10-29": 1,
       "2026-10-30": 6,
-      "2026-11-15": 33,
+      "2026-11-15": 19,
       "2026-11-16": 16,
       "2026-11-17": 2,
       "2026-11-18": 18,
@@ -537,8 +537,8 @@
       "2026-11-24": 1,
       "2026-11-25": 8,
       "2026-11-26": 46,
-      "2026-11-27": 45,
-      "2026-11-28": 5
+      "2026-11-27": 46,
+      "2026-11-28": 18
     }
   },
   "contributions": {
@@ -591,6 +591,7 @@
       "2026-11-08": 135,
       "2026-11-15": 158,
       "2026-11-22": 44,
+      "2026-11-29": 0,
       "2026-01-05": 46,
       "2026-01-12": 1,
       "2026-01-19": 36,
@@ -827,7 +828,7 @@
       "2026-11-06": 231,
       "2026-11-13": 11,
       "2026-11-20": 103,
-      "2026-11-27": 70,
+      "2026-11-27": 71,
       "2026-01-03": 34,
       "2026-01-10": 0,
       "2026-01-17": 2,
@@ -875,7 +876,7 @@
       "2026-11-07": 153,
       "2026-11-14": 54,
       "2026-11-21": 23,
-      "2026-11-28": 31,
+      "2026-11-28": 45,
       "2025-01-05": 0,
       "2025-01-12": 0,
       "2025-01-19": 0,
@@ -1247,7 +1248,7 @@
       "2026": "current"
     },
     "history_complete": false,
-    "fetched_at": "2026-11-28T12:23:57.789Z",
+    "fetched_at": "2026-11-28T20:36:01.049Z",
     "notes": []
   },
   "productivity": {
@@ -1263,32 +1264,32 @@
       18,
       8,
       11,
-      20,
+      22,
       71,
-      7,
+      8,
       13,
       100,
       28,
-      51,
-      16,
-      64,
+      56,
+      17,
+      65,
       47,
-      20,
-      16,
+      12,
+      14,
       38
     ],
     "by_weekday": [
-      42,
+      28,
       17,
       3,
       96,
       130,
-      272,
-      30
+      273,
+      43
     ],
     "sample_commits": 590,
     "window_from": "2026-10-22",
-    "window_to": "2026-11-28"
+    "window_to": "2026-11-29"
   },
   "events": [
     {
@@ -3155,76 +3156,6 @@
       "type": "pr",
       "id": "frpboy#6408792255",
       "date": "2026-11-15T20:00:11Z"
-    },
-    {
-      "type": "commit",
-      "id": "commit:6760c3e9c7a38ebf4af91218d622d8d8084544c7",
-      "date": "2026-11-15T21:23:21.000+05:30"
-    },
-    {
-      "type": "commit",
-      "id": "commit:8098c085908523213b2fc51c1b349e1e2e1bb090",
-      "date": "2026-11-15T21:29:46.000+05:30"
-    },
-    {
-      "type": "commit",
-      "id": "commit:ad7247148f80366e6f2d8a5fefc79f8222b986fc",
-      "date": "2026-11-15T21:30:28.000+05:30"
-    },
-    {
-      "type": "commit",
-      "id": "commit:aafdcc3f74bad4719213f17209173c7905996139",
-      "date": "2026-11-15T21:34:16.000+05:30"
-    },
-    {
-      "type": "commit",
-      "id": "commit:dcd4b66c82d388a9e3e33909719c94f58e01fd00",
-      "date": "2026-11-15T21:34:40.000+05:30"
-    },
-    {
-      "type": "commit",
-      "id": "commit:66ae2411baf21e145115209abcc34476f89ddbb4",
-      "date": "2026-11-15T21:37:29.000+05:30"
-    },
-    {
-      "type": "commit",
-      "id": "commit:de8529425c087580c15c7cdf3ad0ad48fe7609c6",
-      "date": "2026-11-15T21:37:38.000+05:30"
-    },
-    {
-      "type": "commit",
-      "id": "commit:c5cc95f000df98c50e5e975e8943336a74de49c7",
-      "date": "2026-11-15T21:39:40.000+05:30"
-    },
-    {
-      "type": "commit",
-      "id": "commit:8db0a4cea7b0f42a0782adab536ccfbb90408ab4",
-      "date": "2026-11-15T21:41:18.000+05:30"
-    },
-    {
-      "type": "commit",
-      "id": "commit:8688c626884cabc0c3b099c44a5f95a3cd4cfb6e",
-      "date": "2026-11-15T21:44:16.000+05:30"
-    },
-    {
-      "type": "commit",
-      "id": "commit:88b9bc85712e3c59e64f96a2b5d8f38e7d94d9af",
-      "date": "2026-11-15T21:45:48.000+05:30"
-    },
-    {
-      "type": "commit",
-      "id": "commit:6e6b513a78fc58d32b57e0d1a3f3ef0a37c54f12",
-      "date": "2026-11-15T21:46:26.000+05:30"
-    },
-    {
-      "type": "commit",
-      "id": "commit:2adce2fde9550d677d60ae40ac0d13d8147bbf5a",
-      "date": "2026-11-15T22:01:39.000+05:30"
-    },
-    {
-      "type": "commit",
-      "id": "commit:6cb05c7854d6b547a9c01131b3a17f0a0660de52",
-      "date": "2026-11-15T22:13:28.000+05:30"
     },
     {
       "type": "commit",
@@ -5133,6 +5064,11 @@
     },
     {
       "type": "commit",
+      "id": "commit:8820bfaa14b42848d3b6c1c5651d96c1f9883d79",
+      "date": "2026-11-27T17:12:29.000+05:30"
+    },
+    {
+      "type": "commit",
       "id": "commit:ab0e1ea4f72fe6190d42a6b7fe41d6300d258695",
       "date": "2026-11-27T17:42:53.000+05:30"
     },
@@ -5228,6 +5164,21 @@
     },
     {
       "type": "commit",
+      "id": "commit:ca9aa5d1e9e8b8a8f960baa3b67f16465e1b65c3",
+      "date": "2026-11-28T11:25:45.000+05:30"
+    },
+    {
+      "type": "commit",
+      "id": "commit:ef60bcea3dd79845e03d1429c65ac0d59225a315",
+      "date": "2026-11-28T11:26:51.000+05:30"
+    },
+    {
+      "type": "commit",
+      "id": "commit:590707968486cca7617ec285f65e60cdba36f2ce",
+      "date": "2026-11-28T13:45:45.000+05:30"
+    },
+    {
+      "type": "commit",
       "id": "commit:fa6f4010f283f6dfcc3577493a41b1d59401f6f6",
       "date": "2026-11-28T14:15:24.000+05:30"
     },
@@ -5240,6 +5191,56 @@
       "type": "commit",
       "id": "commit:7fb46fc370187054a203a2ef80d847811d7ec6ca",
       "date": "2026-11-28T16:49:39.000+05:30"
+    },
+    {
+      "type": "commit",
+      "id": "commit:31aaa74aa690d26c1d0563cf5f0fd3579a23a750",
+      "date": "2026-11-28T17:17:28.000+05:30"
+    },
+    {
+      "type": "commit",
+      "id": "commit:0c03f4dd64829443906bbe09a4797e5b64d6363f",
+      "date": "2026-11-28T17:18:27.000+05:30"
+    },
+    {
+      "type": "commit",
+      "id": "commit:1ee67051f0dd814ae1fdabac9317a7242d8c2e5d",
+      "date": "2026-11-28T17:19:24.000+05:30"
+    },
+    {
+      "type": "commit",
+      "id": "commit:97008838f41a88f5e9df341557d46f5712cc090e",
+      "date": "2026-11-28T17:20:47.000+05:30"
+    },
+    {
+      "type": "commit",
+      "id": "commit:bac3e1eb75255095fb15d51ecbf321ebe9df31f2",
+      "date": "2026-11-28T18:48:29.000+05:30"
+    },
+    {
+      "type": "commit",
+      "id": "commit:af301eb5a1c332d07ea579b91b3533423f5d6a9d",
+      "date": "2026-11-28T19:17:27.000+05:30"
+    },
+    {
+      "type": "commit",
+      "id": "commit:8b0bdead8847c153a77d206dd16a14401f8f561d",
+      "date": "2026-11-28T21:37:17.000+05:30"
+    },
+    {
+      "type": "commit",
+      "id": "commit:a6190d489cbb714dee600f5e3eeed4b71aeeadf0",
+      "date": "2026-11-28T21:38:14.000+05:30"
+    },
+    {
+      "type": "commit",
+      "id": "commit:269f69d4b27684288247e7f71d97b8ebf7356963",
+      "date": "2026-11-28T21:39:03.000+05:30"
+    },
+    {
+      "type": "commit",
+      "id": "commit:87e7137d9cf74833d54881178337373f9ef161af",
+      "date": "2026-11-28T21:39:56.000+05:30"
     }
   ]
 }
