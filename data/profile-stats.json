@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T20:35:25.400Z",
+  "generated_at": "2026-11-29T01:40:14.875Z",
   "account": "frpboy",
   "timezone": "Asia/Kolkata",
   "data_scope": "public",
@@ -39,14 +39,14 @@
   },
   "languages": {
     "bytes": {
-      "TypeScript": 40711989,
-      "CSS": 842616,
-      "JavaScript": 11068372,
       "Python": 3179147,
       "Rust": 50625151,
       "Shell": 557707,
       "PowerShell": 142347,
       "RenderScript": 2,
+      "JavaScript": 11068372,
+      "TypeScript": 40711989,
+      "CSS": 842616,
       "Kotlin": 3386413,
       "C": 1208276,
       "HTML": 2590997,
@@ -87,6 +87,24 @@
   "repos": {
     "list": [
       {
+        "name": "The-last-signal-",
+        "fork": true,
+        "archived": false,
+        "language": "Python",
+        "stars": 0,
+        "forks": 0,
+        "pushed_at": "2026-11-29T00:36:28Z"
+      },
+      {
+        "name": "frpboy",
+        "fork": false,
+        "archived": false,
+        "language": "JavaScript",
+        "stars": 1,
+        "forks": 0,
+        "pushed_at": "2026-11-28T20:36:02Z"
+      },
+      {
         "name": "repo-verse",
         "fork": true,
         "archived": false,
@@ -96,15 +114,6 @@
         "pushed_at": "2026-11-28T19:11:58Z"
       },
       {
-        "name": "The-last-signal-",
-        "fork": true,
-        "archived": false,
-        "language": "Python",
-        "stars": 0,
-        "forks": 0,
-        "pushed_at": "2026-11-28T18:58:50Z"
-      },
-      {
         "name": "Seali",
         "fork": false,
         "archived": false,
@@ -112,15 +121,6 @@
         "stars": 1,
         "forks": 0,
         "pushed_at": "2026-11-28T18:20:16Z"
-      },
-      {
-        "name": "frpboy",
-        "fork": false,
-        "archived": false,
-        "language": "JavaScript",
-        "stars": 1,
-        "forks": 0,
-        "pushed_at": "2026-11-28T17:10:48Z"
       },
       {
         "name": "frpboy-Portfolio",
@@ -483,9 +483,9 @@
         "pushed_at": "2026-01-19T19:12:38Z"
       }
     ],
-    "collected_at": "2026-11-28T20:35:25.400Z"
+    "collected_at": "2026-11-29T01:40:14.875Z"
   },
-  "repos_collected_at": "2026-11-28T20:35:25.400Z",
+  "repos_collected_at": "2026-11-29T01:40:14.875Z",
   "activity": {
     "days": {
       "2026-10-22": 72,
@@ -1248,7 +1248,7 @@
       "2026": "current"
     },
     "history_complete": false,
-    "fetched_at": "2026-11-28T20:36:01.049Z",
+    "fetched_at": "2026-11-29T01:40:52.843Z",
     "notes": []
   },
   "productivity": {
