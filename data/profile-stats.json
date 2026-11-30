@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T18:18:28.349Z",
+  "generated_at": "2026-11-30T00:48:15.447Z",
   "account": "frpboy",
   "timezone": "Asia/Kolkata",
   "data_scope": "public",
@@ -39,15 +39,16 @@
   },
   "languages": {
     "bytes": {
+      "JavaScript": 11095771,
+      "HTML": 2590997,
+      "CSS": 842616,
+      "TypeScript": 40711989,
+      "Handlebars": 1052,
       "Python": 3180730,
       "Rust": 50625151,
       "Shell": 557707,
       "PowerShell": 142347,
       "RenderScript": 2,
-      "JavaScript": 11095771,
-      "HTML": 2590997,
-      "CSS": 842616,
-      "TypeScript": 40711989,
       "Kotlin": 3402536,
       "C": 1208276,
       "Java": 1037671,
@@ -66,7 +67,6 @@
       "Objective-C": 7850,
       "Ruby": 6032,
       "GLSL": 4005,
-      "Handlebars": 1052,
       "CoffeeScript": 18688,
       "Lean": 42510,
       "Emacs Lisp": 4726,
@@ -87,22 +87,49 @@
   "repos": {
     "list": [
       {
-        "name": "The-last-signal-",
-        "fork": true,
-        "archived": false,
-        "language": "Python",
-        "stars": 0,
-        "forks": 0,
-        "pushed_at": "2026-11-29T17:50:12Z"
-      },
-      {
         "name": "adblocker-test-lab",
         "fork": false,
         "archived": false,
         "language": "JavaScript",
         "stars": 0,
         "forks": 1,
-        "pushed_at": "2026-11-29T16:16:33Z"
+        "pushed_at": "2026-11-30T00:40:12Z"
+      },
+      {
+        "name": "autoreadme",
+        "fork": false,
+        "archived": false,
+        "language": "TypeScript",
+        "stars": 0,
+        "forks": 0,
+        "pushed_at": "2026-11-30T00:40:04Z"
+      },
+      {
+        "name": "The-last-signal-",
+        "fork": true,
+        "archived": false,
+        "language": "Python",
+        "stars": 0,
+        "forks": 0,
+        "pushed_at": "2026-11-30T00:06:31Z"
+      },
+      {
+        "name": "repo-verse",
+        "fork": true,
+        "archived": false,
+        "language": "TypeScript",
+        "stars": 0,
+        "forks": 0,
+        "pushed_at": "2026-11-29T19:36:28Z"
+      },
+      {
+        "name": "frpboy",
+        "fork": false,
+        "archived": false,
+        "language": "JavaScript",
+        "stars": 1,
+        "forks": 0,
+        "pushed_at": "2026-11-29T18:19:07Z"
       },
       {
         "name": "Seali",
@@ -114,15 +141,6 @@
         "pushed_at": "2026-11-29T12:13:03Z"
       },
       {
-        "name": "frpboy",
-        "fork": false,
-        "archived": false,
-        "language": "JavaScript",
-        "stars": 1,
-        "forks": 0,
-        "pushed_at": "2026-11-29T09:29:32Z"
-      },
-      {
         "name": "split-apk-toolkit",
         "fork": false,
         "archived": false,
@@ -130,15 +148,6 @@
         "stars": 0,
         "forks": 0,
         "pushed_at": "2026-11-29T08:05:25Z"
-      },
-      {
-        "name": "repo-verse",
-        "fork": true,
-        "archived": false,
-        "language": "TypeScript",
-        "stars": 0,
-        "forks": 0,
-        "pushed_at": "2026-11-29T04:05:58Z"
       },
       {
         "name": "frpboy-Portfolio",
@@ -229,15 +238,6 @@
         "stars": 0,
         "forks": 0,
         "pushed_at": "2026-11-22T04:48:10Z"
-      },
-      {
-        "name": "autoreadme",
-        "fork": false,
-        "archived": false,
-        "language": "TypeScript",
-        "stars": 0,
-        "forks": 0,
-        "pushed_at": "2026-11-16T00:39:32Z"
       },
       {
         "name": "frpboy.github.io",
@@ -492,9 +492,9 @@
         "pushed_at": "2026-01-19T19:12:38Z"
       }
     ],
-    "collected_at": "2026-11-29T18:18:28.349Z"
+    "collected_at": "2026-11-30T00:48:15.447Z"
   },
-  "repos_collected_at": "2026-11-29T18:18:28.349Z",
+  "repos_collected_at": "2026-11-30T00:48:15.447Z",
   "activity": {
     "days": {
       "2026-10-22": 72,
@@ -650,6 +650,7 @@
       "2026-11-09": 132,
       "2026-11-16": 42,
       "2026-11-23": 10,
+      "2026-11-30": 0,
       "2026-01-06": 5,
       "2026-01-13": 1,
       "2026-01-20": 34,
@@ -1259,7 +1260,7 @@
       "2026": "current"
     },
     "history_complete": false,
-    "fetched_at": "2026-11-29T18:19:05.384Z",
+    "fetched_at": "2026-11-30T00:48:54.505Z",
     "notes": []
   },
   "productivity": {
@@ -1300,7 +1301,7 @@
     ],
     "sample_commits": 590,
     "window_from": "2026-10-22",
-    "window_to": "2026-11-29"
+    "window_to": "2026-11-30"
   },
   "events": [
     {
