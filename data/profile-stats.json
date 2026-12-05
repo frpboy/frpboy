@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T17:30:19.319Z",
+  "generated_at": "2026-12-05T23:28:54.467Z",
   "account": "frpboy",
   "timezone": "Asia/Kolkata",
   "data_scope": "public",
@@ -44,12 +44,12 @@
       "Shell": 558274,
       "PowerShell": 252100,
       "RenderScript": 2,
+      "JavaScript": 11130182,
       "TypeScript": 40858272,
+      "CSS": 844836,
       "HTML": 2591518,
       "PLpgSQL": 170814,
-      "JavaScript": 11130182,
       "MDX": 12388913,
-      "CSS": 844836,
       "Dockerfile": 14918,
       "C#": 1295377,
       "Kotlin": 3402536,
@@ -93,7 +93,25 @@
         "language": "Python",
         "stars": 0,
         "forks": 0,
-        "pushed_at": "2026-12-05T17:12:28Z"
+        "pushed_at": "2026-12-05T23:13:06Z"
+      },
+      {
+        "name": "frpboy",
+        "fork": false,
+        "archived": false,
+        "language": "JavaScript",
+        "stars": 1,
+        "forks": 0,
+        "pushed_at": "2026-12-05T20:12:29Z"
+      },
+      {
+        "name": "repo-verse",
+        "fork": true,
+        "archived": false,
+        "language": "TypeScript",
+        "stars": 0,
+        "forks": 0,
+        "pushed_at": "2026-12-05T19:36:39Z"
       },
       {
         "name": "frpboy-Portfolio",
@@ -105,15 +123,6 @@
         "pushed_at": "2026-12-05T14:16:01Z"
       },
       {
-        "name": "frpboy",
-        "fork": false,
-        "archived": false,
-        "language": "JavaScript",
-        "stars": 1,
-        "forks": 0,
-        "pushed_at": "2026-12-05T12:32:21Z"
-      },
-      {
         "name": "zerpai-governance",
         "fork": false,
         "archived": false,
@@ -121,15 +130,6 @@
         "stars": 0,
         "forks": 0,
         "pushed_at": "2026-12-05T11:40:24Z"
-      },
-      {
-        "name": "repo-verse",
-        "fork": true,
-        "archived": false,
-        "language": "TypeScript",
-        "stars": 0,
-        "forks": 0,
-        "pushed_at": "2026-12-04T19:57:24Z"
       },
       {
         "name": "tester-exchange",
@@ -501,9 +501,9 @@
         "pushed_at": "2026-01-19T19:12:38Z"
       }
     ],
-    "collected_at": "2026-12-05T17:30:19.319Z"
+    "collected_at": "2026-12-05T23:28:54.467Z"
   },
-  "repos_collected_at": "2026-12-05T17:30:19.319Z",
+  "repos_collected_at": "2026-12-05T23:28:54.467Z",
   "activity": {
     "days": {
       "2026-10-28": 21,
@@ -613,6 +613,7 @@
       "2026-11-15": 170,
       "2026-11-22": 45,
       "2026-11-29": 21,
+      "2026-12-06": 0,
       "2026-01-05": 46,
       "2026-01-12": 1,
       "2026-01-19": 36,
@@ -1275,7 +1276,7 @@
       "2026": "current"
     },
     "history_complete": false,
-    "fetched_at": "2026-12-05T17:30:55.590Z",
+    "fetched_at": "2026-12-05T23:29:31.515Z",
     "notes": []
   },
   "productivity": {
@@ -1316,7 +1317,7 @@
     ],
     "sample_commits": 361,
     "window_from": "2026-10-28",
-    "window_to": "2026-12-05"
+    "window_to": "2026-12-06"
   },
   "events": [
     {
