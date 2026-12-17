@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T19:08:35.082Z",
+  "generated_at": "2026-12-17T01:04:39.196Z",
   "account": "frpboy",
   "timezone": "Asia/Kolkata",
   "data_scope": "public",
@@ -39,17 +39,17 @@
   },
   "languages": {
     "bytes": {
-      "JavaScript": 11130182,
       "Python": 3374974,
-      "TypeScript": 40874479,
       "Rust": 50625151,
       "Shell": 558274,
       "PowerShell": 254102,
       "RenderScript": 2,
+      "TypeScript": 40874479,
+      "CSS": 844836,
+      "JavaScript": 11130182,
       "HTML": 2591518,
       "MDX": 12433193,
       "PLpgSQL": 170814,
-      "CSS": 844836,
       "Kotlin": 3403300,
       "C": 1208276,
       "C#": 1295377,
@@ -87,22 +87,31 @@
   "repos": {
     "list": [
       {
-        "name": "frpboy",
-        "fork": false,
-        "archived": false,
-        "language": "JavaScript",
-        "stars": 1,
-        "forks": 0,
-        "pushed_at": "2026-12-16T19:07:28Z"
-      },
-      {
         "name": "The-last-signal-",
         "fork": true,
         "archived": false,
         "language": "Python",
         "stars": 0,
         "forks": 0,
-        "pushed_at": "2026-12-16T18:57:22Z"
+        "pushed_at": "2026-12-17T00:59:02Z"
+      },
+      {
+        "name": "repo-verse",
+        "fork": true,
+        "archived": false,
+        "language": "TypeScript",
+        "stars": 0,
+        "forks": 0,
+        "pushed_at": "2026-12-16T20:28:29Z"
+      },
+      {
+        "name": "frpboy",
+        "fork": false,
+        "archived": false,
+        "language": "JavaScript",
+        "stars": 1,
+        "forks": 0,
+        "pushed_at": "2026-12-16T19:09:18Z"
       },
       {
         "name": "frpboy-Portfolio",
@@ -112,15 +121,6 @@
         "stars": 0,
         "forks": 0,
         "pushed_at": "2026-12-16T13:15:18Z"
-      },
-      {
-        "name": "repo-verse",
-        "fork": true,
-        "archived": false,
-        "language": "TypeScript",
-        "stars": 0,
-        "forks": 0,
-        "pushed_at": "2026-12-16T05:17:54Z"
       },
       {
         "name": "Seali",
@@ -501,9 +501,9 @@
         "pushed_at": "2026-01-19T19:12:38Z"
       }
     ],
-    "collected_at": "2026-12-16T19:08:35.082Z"
+    "collected_at": "2026-12-17T01:04:39.196Z"
   },
-  "repos_collected_at": "2026-12-16T19:08:35.082Z",
+  "repos_collected_at": "2026-12-17T01:04:39.196Z",
   "activity": {
     "days": {
       "2026-10-28": 20,
@@ -1303,7 +1303,7 @@
       "2026": "current"
     },
     "history_complete": false,
-    "fetched_at": "2026-12-16T19:09:16.521Z",
+    "fetched_at": "2026-12-17T01:05:16.257Z",
     "notes": []
   },
   "productivity": {
