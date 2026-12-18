@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T13:23:40.075Z",
+  "generated_at": "2026-12-18T18:23:42.774Z",
   "account": "frpboy",
   "timezone": "Asia/Kolkata",
   "data_scope": "public",
@@ -21,7 +21,7 @@
   },
   "profile": {
     "login": "frpboy",
-    "name": "Rahul",
+    "name": "Rahul Muraleedharan",
     "created_at": "2023-05-28T07:39:08Z",
     "followers": 12,
     "following": 22,
@@ -44,9 +44,9 @@
       "Shell": 558274,
       "PowerShell": 254102,
       "RenderScript": 2,
-      "JavaScript": 11130182,
       "TypeScript": 40874479,
       "CSS": 844836,
+      "JavaScript": 11130182,
       "HTML": 2591518,
       "MDX": 12433193,
       "PLpgSQL": 170814,
@@ -93,16 +93,7 @@
         "language": "Python",
         "stars": 0,
         "forks": 0,
-        "pushed_at": "2026-12-18T11:34:46Z"
-      },
-      {
-        "name": "frpboy",
-        "fork": false,
-        "archived": false,
-        "language": "JavaScript",
-        "stars": 1,
-        "forks": 0,
-        "pushed_at": "2026-12-18T09:59:13Z"
+        "pushed_at": "2026-12-18T18:04:45Z"
       },
       {
         "name": "repo-verse",
@@ -111,7 +102,16 @@
         "language": "TypeScript",
         "stars": 0,
         "forks": 0,
-        "pushed_at": "2026-12-18T02:52:25Z"
+        "pushed_at": "2026-12-18T16:58:44Z"
+      },
+      {
+        "name": "frpboy",
+        "fork": false,
+        "archived": false,
+        "language": "JavaScript",
+        "stars": 1,
+        "forks": 0,
+        "pushed_at": "2026-12-18T13:24:23Z"
       },
       {
         "name": "frpboy-Portfolio",
@@ -501,9 +501,9 @@
         "pushed_at": "2026-01-19T19:12:38Z"
       }
     ],
-    "collected_at": "2026-12-18T13:23:40.075Z"
+    "collected_at": "2026-12-18T18:23:42.774Z"
   },
-  "repos_collected_at": "2026-12-18T13:23:40.075Z",
+  "repos_collected_at": "2026-12-18T18:23:42.774Z",
   "activity": {
     "days": {
       "2026-10-28": 20,
@@ -1306,7 +1306,7 @@
       "2026": "current"
     },
     "history_complete": false,
-    "fetched_at": "2026-12-18T13:24:22.250Z",
+    "fetched_at": "2026-12-18T18:24:19.252Z",
     "notes": []
   },
   "productivity": {
