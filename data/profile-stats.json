@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T13:35:44.865Z",
+  "generated_at": "2026-12-19T17:54:53.269Z",
   "account": "frpboy",
   "timezone": "Asia/Kolkata",
   "data_scope": "public",
@@ -39,17 +39,17 @@
   },
   "languages": {
     "bytes": {
-      "TypeScript": 40874479,
-      "HTML": 2591518,
-      "MDX": 12433193,
-      "PLpgSQL": 170814,
       "JavaScript": 11130182,
-      "CSS": 844836,
       "Python": 3374974,
+      "TypeScript": 40874479,
+      "CSS": 844836,
       "Rust": 50625151,
       "Shell": 558274,
       "PowerShell": 254102,
       "RenderScript": 2,
+      "HTML": 2591518,
+      "MDX": 12439016,
+      "PLpgSQL": 170814,
       "Kotlin": 3403300,
       "C": 1208276,
       "C#": 1295377,
@@ -87,31 +87,13 @@
   "repos": {
     "list": [
       {
-        "name": "frpboy-Portfolio",
-        "fork": false,
-        "archived": false,
-        "language": "TypeScript",
-        "stars": 0,
-        "forks": 0,
-        "pushed_at": "2026-12-19T13:15:54Z"
-      },
-      {
-        "name": "The-last-signal-",
-        "fork": true,
-        "archived": false,
-        "language": "Python",
-        "stars": 0,
-        "forks": 0,
-        "pushed_at": "2026-12-19T07:53:57Z"
-      },
-      {
         "name": "frpboy",
         "fork": false,
         "archived": false,
         "language": "JavaScript",
         "stars": 1,
         "forks": 0,
-        "pushed_at": "2026-12-19T07:00:28Z"
+        "pushed_at": "2026-12-19T16:50:36Z"
       },
       {
         "name": "repo-verse",
@@ -120,7 +102,25 @@
         "language": "TypeScript",
         "stars": 0,
         "forks": 0,
-        "pushed_at": "2026-12-19T02:52:29Z"
+        "pushed_at": "2026-12-19T16:07:03Z"
+      },
+      {
+        "name": "The-last-signal-",
+        "fork": true,
+        "archived": false,
+        "language": "Python",
+        "stars": 0,
+        "forks": 0,
+        "pushed_at": "2026-12-19T14:14:41Z"
+      },
+      {
+        "name": "frpboy-Portfolio",
+        "fork": false,
+        "archived": false,
+        "language": "TypeScript",
+        "stars": 0,
+        "forks": 0,
+        "pushed_at": "2026-12-19T13:15:54Z"
       },
       {
         "name": "Seali",
@@ -501,9 +501,9 @@
         "pushed_at": "2026-01-19T19:12:38Z"
       }
     ],
-    "collected_at": "2026-12-19T13:35:44.865Z"
+    "collected_at": "2026-12-19T17:54:53.269Z"
   },
-  "repos_collected_at": "2026-12-19T13:35:44.865Z",
+  "repos_collected_at": "2026-12-19T17:54:53.269Z",
   "activity": {
     "days": {
       "2026-10-28": 20,
@@ -1309,7 +1309,7 @@
       "2026": "current"
     },
     "history_complete": false,
-    "fetched_at": "2026-12-19T13:36:22.893Z",
+    "fetched_at": "2026-12-19T17:55:30.975Z",
     "notes": []
   },
   "productivity": {
