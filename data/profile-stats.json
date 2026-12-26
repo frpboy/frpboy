@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T02:38:45.868Z",
+  "generated_at": "2026-12-26T09:05:59.551Z",
   "account": "frpboy",
   "timezone": "Asia/Kolkata",
   "data_scope": "public",
@@ -39,14 +39,14 @@
   },
   "languages": {
     "bytes": {
+      "JavaScript": 11130182,
       "Python": 3374974,
+      "TypeScript": 40874479,
+      "CSS": 844836,
       "Rust": 50625151,
       "Shell": 558274,
       "PowerShell": 254102,
       "RenderScript": 2,
-      "JavaScript": 11130182,
-      "TypeScript": 40874479,
-      "CSS": 844836,
       "HTML": 2591518,
       "MDX": 12454166,
       "PLpgSQL": 170814,
@@ -87,22 +87,13 @@
   "repos": {
     "list": [
       {
-        "name": "The-last-signal-",
-        "fork": true,
-        "archived": false,
-        "language": "Python",
-        "stars": 0,
-        "forks": 0,
-        "pushed_at": "2026-12-26T02:19:33Z"
-      },
-      {
         "name": "frpboy",
         "fork": false,
         "archived": false,
         "language": "JavaScript",
         "stars": 1,
         "forks": 0,
-        "pushed_at": "2026-12-25T22:12:10Z"
+        "pushed_at": "2026-12-26T05:26:58Z"
       },
       {
         "name": "repo-verse",
@@ -111,7 +102,16 @@
         "language": "TypeScript",
         "stars": 0,
         "forks": 0,
-        "pushed_at": "2026-12-25T17:59:32Z"
+        "pushed_at": "2026-12-26T03:31:11Z"
+      },
+      {
+        "name": "The-last-signal-",
+        "fork": true,
+        "archived": false,
+        "language": "Python",
+        "stars": 0,
+        "forks": 0,
+        "pushed_at": "2026-12-26T02:59:16Z"
       },
       {
         "name": "frpboy-Portfolio",
@@ -501,9 +501,9 @@
         "pushed_at": "2026-01-19T19:12:38Z"
       }
     ],
-    "collected_at": "2026-12-26T02:38:45.868Z"
+    "collected_at": "2026-12-26T09:05:59.551Z"
   },
-  "repos_collected_at": "2026-12-26T02:38:45.868Z",
+  "repos_collected_at": "2026-12-26T09:05:59.551Z",
   "activity": {
     "days": {
       "2026-10-28": 20,
@@ -1320,7 +1320,7 @@
       "2026": "current"
     },
     "history_complete": false,
-    "fetched_at": "2026-12-26T02:39:23.578Z",
+    "fetched_at": "2026-12-26T09:06:37.514Z",
     "notes": []
   },
   "productivity": {
